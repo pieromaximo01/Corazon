@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💝 Una Invitación Especial</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Pantalla de inicio -->
+    <div id="start-screen" class="screen active">
+        <div class="glass-card">
+            <h1 class="title">💝</h1>
+            <h2 class="subtitle">Una Invitación Especial</h2>
+            <p class="instruction">Atrapa los corazones con tu cursor ❤️</p>
+            <p class="instruction-mobile">Toca los corazones para atraparlos ❤️</p>
+            <button id="start-btn" class="btn-primary">Comenzar</button>
+        </div>
+    </div>
+
+    <!-- Pantalla de juego -->
+    <div id="game-screen" class="screen">
+        <div class="game-header">
+            <div class="score-container">
+                <span class="score-label">Corazones:</span>
+                <span id="score" class="score-value">0</span>
+            </div>
+            <div class="progress-container">
+                <div id="progress-bar" class="progress-bar"></div>
+            </div>
+        </div>
+        <div id="game-area" class="game-area">
+            <!-- Los corazones aparecerán aquí -->
+        </div>
+    </div>
+
+    <!-- Pantalla de invitación -->
+    <div id="invitation-screen" class="screen">
+        <div class="invitation-card">
+            <div class="hearts-decoration">
+                <span class="float-heart">💕</span>
+                <span class="float-heart">💖</span>
+                <span class="float-heart">💝</span>
+                <span class="float-heart">❤️</span>
+                <span class="float-heart">💗</span>
+            </div>
+            
+            <h1 class="invitation-title">¡Lo Lograste! 🎉</h1>
+            
+            <div class="invitation-message">
+                <p class="message-line">Así como atrapaste cada corazón,</p>
+                <p class="message-line">tú atrapaste el mío desde el primer día...</p>
+                <p class="message-line big-question">¿Quieres ser mi San Valentín? 💕</p>
+            </div>
+
+            <div class="buttons-container">
+                <button id="yes-btn" class="btn-yes">¡Sí! 💖</button>
+                <button id="super-yes-btn" class="btn-super-yes">¡SÍ, con todo mi corazón! 💝</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Pantalla de respuesta -->
+    <div id="response-screen" class="screen">
+        <div class="response-card">
+            <div class="celebration">🎊 ✨ 💝 ✨ 🎊</div>
+            <h1 class="response-title">¡Eres increíble! 😍</h1>
+            <p class="response-message">Este 14 de febrero será inolvidable</p>
+            <p class="response-message">porque lo pasaré contigo 💕</p>
+            <div class="hearts-rain">
+                <span>❤️</span><span>💖</span><span>💝</span>
+                <span>💗</span><span>💕</span><span>💓</span>
+                <span>❤️</span><span>💖</span><span>💝</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
